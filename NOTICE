@@ -1,17 +1,22 @@
-# NOTICE
+pytimbr
+Copyright (c) 2023 Timbr.ai
 
-This project is licensed under the MIT License. Additionally, it includes the following third-party dependencies:
+pytimbr is licensed under the MIT License (see LICENSE), except for the
+third-party code listed below, which is included in this package under its own
+license.
 
-1. JPype1
-  - License: Apache License 2.0
-  - Source: https://pypi.org/project/JPype1/
-  - Summary: A permissive license allowing use, modification, and distribution with attribution.
+JayDeBeApi
+  Copyright 2010-2015 Bastian Bowe
+  https://github.com/baztian/jaydebeapi
+  License: GNU Lesser General Public License, version 3 or later
+  (see licenses/LICENSE-LGPL-3.0 and licenses/LICENSE-GPL-3.0)
+  Files: pytimbr/timbr_jdbapi.py (modified by Timbr.ai)
 
-2. JPype1 (Additional)
-  - License: GNU General Public License v2.0 with Classpath Exception
-  - Source: https://pypi.org/project/JPype1/
-  - Summary: This license permits linking with independent modules under terms of your choice, provided they are compatible with linked libraries.
-
----
-
-Please refer to the `LICENSE` file for the primary license and further details about dependency licenses.
+Apache Hive JDBC driver
+  Copyright 2008-2024 The Apache Software Foundation
+  This product includes software developed at The Apache Software Foundation
+  (http://www.apache.org/).
+  License: Apache License, Version 2.0
+  Files: pytimbr/jars/hive-jdbc-4.0.1-standalone.jar (unmodified)
+  The license and notice files of the driver, and of the libraries bundled in
+  it, are in the META-INF directory of the jar.
