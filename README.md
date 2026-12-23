@@ -1,7 +1,7 @@
 ![Timbr logo](https://timbr.ai/wp-content/uploads/2025/01/logotimbrai230125.png)
 
-[![FOSSA Status](https://app.fossa.com/api/projects/custom%2B50508%2Fgithub.com%2FWPSemantix%2Ftimbr_python_connector.svg?type=shield&issueType=license)](https://app.fossa.com/projects/custom%2B50508%2Fgithub.com%2FWPSemantix%2Ftimbr_python_connector?ref=badge_shield&issueType=license)
-[![FOSSA Status](https://app.fossa.com/api/projects/custom%2B50508%2Fgithub.com%2FWPSemantix%2Ftimbr_python_connector.svg?type=shield&issueType=security)](https://app.fossa.com/projects/custom%2B50508%2Fgithub.com%2FWPSemantix%2Ftimbr_python_connector?ref=badge_shield&issueType=security)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FWPSemantix%2Ftimbr_python_connector.svg?type=shield&issueType=license)](https://app.fossa.com/projects/git%2Bgithub.com%2FWPSemantix%2Ftimbr_python_connector?ref=badge_shield&issueType=license)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FWPSemantix%2Ftimbr_python_connector.svg?type=shield&issueType=security)](https://app.fossa.com/projects/git%2Bgithub.com%2FWPSemantix%2Ftimbr_python_connector?ref=badge_shield&issueType=security)
 
 <!-- [![Python 3.9](https://img.shields.io/badge/python-3.9-blue)](https://www.python.org/downloads/release/python-3921/) -->
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-31017/)
@@ -225,20 +225,10 @@ This project is a python connector to timbr using JDBC.
   print(df.count())
 ```
 
-## Licensing
-This project is licensed under the MIT License. It includes third-party dependencies with different licenses:
+## License
+pytimbr is licensed under the [MIT License](LICENSE), except for the third-party code included in the package:
 
-### Third-Party Dependencies
+- `pytimbr/timbr_jdbapi.py` is a modified version of [JayDeBeApi](https://github.com/baztian/jaydebeapi), licensed under [LGPL-3.0-or-later](licenses/LICENSE-LGPL-3.0).
+- The bundled Apache Hive JDBC driver is licensed under the Apache License 2.0.
 
-- **JPype1** (version 1.5.1): Dual-licensed under GPL-2.0 and Apache License 2.0
-
-#### JPype1 License: GPL-2.0 and Apache License 2.0
-
-The **JPype1** package is available under both the **GPL-2.0** and the **Apache License 2.0**, and you can choose to use it under either of these licenses:
-
-- **GPL-2.0**: If you choose the GPL-2.0 license, you must comply with its terms, including providing attribution, distributing the source code, and adhering to the requirements for redistribution.
-- **Apache License 2.0**: If you choose the Apache License 2.0, you can use, modify, and distribute the code, as long as you comply with the terms of the Apache License, which generally involves attribution and inclusion of a copy of the license when redistributing the code.
-
-For full details on the licenses, see the [LICENSE](LICENSE) file or visit the links below:
-- [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
-- [GPL-2.0](https://opensource.org/licenses/GPL-2.0)
+See [NOTICE](NOTICE) for details.

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61", "wheel"]
+requires = ["setuptools>=77.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "pytimbr"
 version = "2.1.1"
 description = "Timbr Python connector"
 readme = "README.md"
+license = "MIT AND LGPL-3.0-or-later AND Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "licenses/*"]
 authors = [
   {name = "timbr", email = "contact@timbr.ai"}
 ]
