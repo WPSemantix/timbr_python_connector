@@ -177,7 +177,7 @@ def _jdbc_connect_jpype(jclassname, url, driver_args, jars, libs):
             jpype.startJVM(jvm_path, *args, ignoreUnrecognized=True,
                            convertStrings=True)
     if not jpype.java.lang.Thread.isAttached():
-        jpype.attachThreadToJVM()
+        jpype.java.lang.Thread.attach()
         jpype.java.lang.Thread.currentThread().setContextClassLoader(jpype.java.lang.ClassLoader.getSystemClassLoader())
     global _jdbc_name_to_const
     if _jdbc_name_to_const is None:
@@ -350,13 +350,13 @@ Time = _str_func(datetime.time)
 Timestamp = _str_func(datetime.datetime)
 
 def DateFromTicks(ticks):
-    return apply(Date, time.localtime(ticks)[:3])
+    return Date(*time.localtime(ticks)[:3])
 
 def TimeFromTicks(ticks):
-    return apply(Time, time.localtime(ticks)[3:6])
+    return Time(*time.localtime(ticks)[3:6])
 
 def TimestampFromTicks(ticks):
-    return apply(Timestamp, time.localtime(ticks)[:6])
+    return Timestamp(*time.localtime(ticks)[:6])
 
 # DB-API 2.0 Module Interface connect constructor
 def connect(jclassname, url, driver_args=None, jars=None, libs=None):
@@ -615,7 +615,7 @@ def _to_datetime(conn, rs, col, sqltype):
     if not java_val or rs.wasNull():
         return
     d = datetime.datetime.strptime(str(java_val)[:19], "%Y-%m-%d %H:%M:%S")
-    d = d.replace(microsecond=int(str(java_val.getNanos())[:6]))
+    d = d.replace(microsecond=java_val.getNanos() // 1000)
     return str(d)
 
 def _to_time(conn, rs, col, sqltype):
